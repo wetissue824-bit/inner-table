@@ -1,0 +1,52 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- 圆角方形背景(iOS 风格) -->
+  <defs>
+    <clipPath id="rounded">
+      <rect x="0" y="0" width="512" height="512" rx="115" ry="115"/>
+    </clipPath>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#f9f0dc"/>
+      <stop offset="100%" stop-color="#ecdfc6"/>
+    </radialGradient>
+    <radialGradient id="flame" cx="50%" cy="60%" r="60%">
+      <stop offset="0%" stop-color="#fde8a8"/>
+      <stop offset="50%" stop-color="#f4b860"/>
+      <stop offset="100%" stop-color="#d97a4a"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f4b860" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f4b860" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <!-- 背景 -->
+    <rect x="0" y="0" width="512" height="512" fill="url(#bg)"/>
+
+    <!-- 暖光晕 -->
+    <circle cx="256" cy="220" r="200" fill="url(#glow)"/>
+
+    <!-- 桌面线 -->
+    <ellipse cx="256" cy="400" rx="180" ry="20" fill="#d9c8a3" stroke="#3a2e22" stroke-width="3"/>
+    <path d="M 76 400 Q 76 412 86 418 L 426 418 Q 436 412 436 400" fill="#b89570" stroke="#3a2e22" stroke-width="3"/>
+
+    <!-- 蜡烛 -->
+    <rect x="226" y="280" width="60" height="120" rx="6" fill="#ecdfc6" stroke="#3a2e22" stroke-width="3"/>
+    <ellipse cx="256" cy="280" rx="30" ry="10" fill="#d9c8a3" stroke="#3a2e22" stroke-width="2.5"/>
+
+    <!-- 烛芯 -->
+    <line x1="256" y1="276" x2="256" y2="250" stroke="#3a2e22" stroke-width="3"/>
+
+    <!-- 火焰 -->
+    <path d="M 256 250 Q 232 215 246 175 Q 254 150 256 120 Q 258 150 266 175 Q 280 215 256 250 Z"
+          fill="url(#flame)" stroke="#b85a30" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 256 240 Q 244 215 252 185 Q 256 170 256 155 Q 256 170 260 185 Q 268 215 256 240 Z"
+          fill="#d97a4a" opacity="0.8"/>
+
+    <!-- 小装饰点 -->
+    <circle cx="120" cy="160" r="4" fill="#d97a4a" opacity="0.4"/>
+    <circle cx="392" cy="180" r="5" fill="#f4b860" opacity="0.5"/>
+    <circle cx="380" cy="320" r="3" fill="#8aa37b" opacity="0.5"/>
+    <circle cx="130" cy="340" r="3.5" fill="#d97a4a" opacity="0.4"/>
+  </g>
+</svg>
